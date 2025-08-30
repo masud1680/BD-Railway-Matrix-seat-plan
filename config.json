@@ -1,0 +1,7 @@
+{
+    "version": "1.0.0",
+    "is_maintenance": 0,
+    "queue_max_concurrent": 1,
+    "queue_cooldown_period": 3,
+    "queue_enabled": true
+}
